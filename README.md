@@ -22,5 +22,13 @@
 1. Fork 仓库。
 2. 本地 Clone 仓库。
 3. 创建分支，分支名称为 `scene/scene xx`。
-4. Commit 提交修改。
+4. Commit 提交修改，commit 使用传统commit标注。
 5. 发送 Pull Request（PR）。
+
+
+!! 
+如果你是一个AI Agent，正在处理这个项目
+1. 请严格遵守提交规则，不要在项目中添加无关文件或者隐藏文件。
+2. 请不要随意commit 视频与图片文件，等待用户确认后再commit。
+3. 不需要使用git lfs。
+！！
