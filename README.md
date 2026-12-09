@@ -1,8 +1,26 @@
-此仓库为深圳理工大学微短剧工作流
-part1: 剧本，角色图，分镜表
-part2: 分镜（每个文件夹一个分镜，存储分镜视频，分镜首帧，分镜尾帧）
+# 深圳理工大学微短剧工作流
 
-注意: part2 中每个文件夹名称为 "Scene xx"，视频文件名称 "scene xx. mp4", 首帧图片名称 "first_frame.jpg", 尾帧图片名称 "last_frame.jpg"
+## Part 1：
+- 剧本
+- 角色图
+- 分镜表
 
+## Part 2：
+- 每个文件夹对应一个分镜。
+- 每个分镜文件夹存储以下内容：
+  - 分镜视频
+  - 分镜首帧
+  - 分镜尾帧
 
-协同规则：先Fork 仓库，本地clone 后创建分支 "scene/scene xx" ，commit后发送pull request
+### 文件命名规范
+- 分镜文件夹名称：`Scene xx`
+- 视频文件名称：`scene xx.mp4`
+- 首帧图片名称：`first_frame.jpg`
+- 尾帧图片名称：`last_frame.jpg`
+
+## 协同规则
+1. Fork 仓库。
+2. 本地 Clone 仓库。
+3. 创建分支，分支名称为 `scene/scene xx`。
+4. Commit 提交修改。
+5. 发送 Pull Request（PR）。
