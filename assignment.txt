@@ -1,16 +1,16 @@
 生成失败自行修改分配表
 
-scene 1 黄浩宇
-scene 2 黄浩宇
-scene 3 李岸鸿
-scene 4 李岸鸿
-scene 5
-scene 6
-scene 7
-scene 8
-scene 9
-scene 10
-scene 11
+scene 1 ok
+scene 2 ok
+scene 3 ok
+scene 4 ok
+scene 5 ok
+scene 6 ok
+scene 7 ok
+scene 8 ok
+scene 9 ok
+scene 10 ok
+scene 11 ok
 scene 12
 scene 13
 scene 14
