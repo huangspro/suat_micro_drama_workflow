@@ -1,5 +1,3 @@
-生成失败自行修改分配表
-
 scene 1 ok
 scene 2 ok
 scene 3 ok
@@ -11,16 +9,16 @@ scene 8 ok
 scene 9 ok
 scene 10 ok
 scene 11 ok
-scene 12
-scene 13
-scene 14
-scene 15
-scene 16
-scene 17
-scene 18
-scene 19
-scene 20
-scene 21
+scene 12 ok 
+scene 13 ok
+scene 14 ok
+scene 15 ok
+scene 16 ok
+scene 17 ok
+scene 18 ok
+scene 19 ok
+scene 20 ok
+scene 21 ok
 scene 22
 scene 23
 scene 24
